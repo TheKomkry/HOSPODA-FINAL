@@ -5,23 +5,133 @@
     "rok": 2026
   },
   "Pondeli": {
-    "jidla": [],
-    "poznamka": "Kovář právě rozdmýchává výheň a kuje plány na obědy. Dejte nám chviličku, než dnešní nabídku pořádně upečeme."
+    "jidla": [
+      {
+        "nazev": "Polévka - kmínová s vejcem a bramborem"
+      },
+      {
+        "nazev": "Špagety po milánsku sypané sýrem",
+        "popis": "",
+        "cena": 185
+      },
+      {
+        "nazev": "Přírodní vepřový plátek",
+        "popis": " chorizová omáčka, hranolky",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená treska tmavá",
+        "popis": " brambory s máslem, tatarka",
+        "cena": 195
+      }
+    ]
   },
   "Utery": {
-    "jidla": [],
-    "poznamka": "Nové recepty zrovna brousíme na kovadlině. Než začnou létat jiskry a menu bude hotové, můžete vybírat z našeho stálého lístku."
+    "jidla": [
+      {
+        "nazev": "Polévka - zabíjačková s kroupami"
+      },
+      {
+        "nazev": "Katův šleh",
+        "popis": " jasmínová rýže",
+        "cena": 185
+      },
+      {
+        "nazev": "Vepřový guláš „Kovář“",
+        "popis": " houskový knedlík",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená treska tmavá",
+        "popis": " brambory s máslem, tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Pečená vepřová žebra",
+        "popis": " salát coleslaw, rozpečený bylinkový chléb",
+        "cena": 240
+      }
+    ]
   },
   "Streda": {
-    "jidla": [],
-    "poznamka": "V kuchyni to dnes duní, jak šéfkuchař vymýšlí ty nejlepší kombinace chutí. Polední menu už dostává jasné obrysy, brzy ho tu najdete!"
+    "jidla": [
+      {
+        "nazev": "Polévka - dršťková z hlívy ústřičné"
+      },
+      {
+        "nazev": "Zapečené šunkofleky s kuřecím masem a zeleninou",
+        "popis": " sterilovaný okurek",
+        "cena": 185
+      },
+      {
+        "nazev": "Holandská sekaná se sýrem gouda",
+        "popis": " mačkané brambory s cibulkou, červená řepa",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená treska tmavá",
+        "popis": " brambory s máslem, tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Pečená vepřová žebra",
+        "popis": " salát coleslaw, rozpečený bylinkový chléb",
+        "cena": 240
+      }
+    ]
   },
   "Ctvrtek": {
-    "jidla": [],
-    "poznamka": "Tvoříme pro vás poctivé jídlo, a to chce svůj čas u rozpálené pece. Hned jak srovnáme suroviny, nabídku sem doplníme."
+    "jidla": [
+      {
+        "nazev": "Polévka - hrstková"
+      },
+      {
+        "nazev": "Halušky s brynzou",
+        "popis": " slaninou a restovaným špekem",
+        "cena": 185
+      },
+      {
+        "nazev": "Vepřová kýta na paprice",
+        "popis": " bramborový knedlík",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená treska tmavá",
+        "popis": " brambory s máslem, tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Pečená vepřová žebra",
+        "popis": " salát coleslaw, rozpečený bylinkový chléb",
+        "cena": 240
+      }
+    ]
   },
   "Patek": {
-    "jidla": [],
-    "poznamka": "Konec týdne si žádá něco speciálního, takže právě ladíme ty nejlepší kousky. Zastavte se za moment, páteční lístek se už chystá!"
+    "jidla": [
+      {
+        "nazev": "Polévka - selská"
+      },
+      {
+        "nazev": "Lívance s lesním ovocem a zakysanou smetanou",
+        "popis": "",
+        "cena": 185
+      },
+      {
+        "nazev": "Česnekový vepřový řízek",
+        "popis": " tradiční bramborový salát",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená treska tmavá",
+        "popis": " brambory s máslem, tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Pečená vepřová žebra",
+        "popis": " salát coleslaw, rozpečený bylinkový chléb",
+        "cena": 240
+      }
+    ]
   }
 }
