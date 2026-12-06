@@ -5,23 +5,118 @@
     "rok": 2026
   },
   "Pondeli": {
-    "jidla": [],
-    "poznamka": "Kovář právě rozdmýchává výheň a kuje plány na obědy. Dejte nám chviličku, než dnešní nabídku pořádně upečeme."
+    "jidla": [
+      {
+        "nazev": "Polévka - špenátový krém s vejcem a bramborem"
+      },
+      {
+        "nazev": "Filované kuřecí prso",
+        "popis": " omáčka z pečených paprik a rajčat, těstoviny",
+        "cena": 185
+      },
+      {
+        "nazev": "Pečená krkovička na česneku",
+        "popis": " dušená rýže",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená vepřová játra",
+        "popis": " bramborový salát s majonézou",
+        "cena": 195
+      }
+    ]
   },
   "Utery": {
-    "jidla": [],
-    "poznamka": "Nové recepty zrovna brousíme na kovadlině. Než začnou létat jiskry a menu bude hotové, můžete vybírat z našeho stálého lístku."
+    "jidla": [
+      {
+        "nazev": "Polévka - krkonošské kyselo"
+      },
+      {
+        "nazev": "Vepřová plec na mrkvi a hrášku",
+        "popis": " mačkané brambory",
+        "cena": 185
+      },
+      {
+        "nazev": "Kuřecí stehno ala kachna",
+        "popis": " tuřanské zelí, variace knedlíků",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená vepřová játra",
+        "popis": " bramborový salát s majonézou",
+        "cena": 195
+      },
+      {
+        "nazev": "Anglický rostbeef",
+        "popis": " pečené grenaile, křenová majonéza",
+        "cena": 299
+      }
+    ]
   },
   "Streda": {
-    "jidla": [],
-    "poznamka": "V kuchyni to dnes duní, jak šéfkuchař vymýšlí ty nejlepší kombinace chutí. Polední menu už dostává jasné obrysy, brzy ho tu najdete!"
+    "jidla": [
+      {
+        "nazev": "Polévka - babiččina bramboračka"
+      },
+      {
+        "nazev": "Zapečené noky s kuřecím masem v sýrové omáčce",
+        "popis": "",
+        "cena": 185
+      },
+      {
+        "nazev": "Kotleta na grilu",
+        "popis": " pepřová omáčka, krokety",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená vepřová játra",
+        "popis": " bramborový salát s majonézou",
+        "cena": 195
+      }
+    ]
   },
   "Ctvrtek": {
-    "jidla": [],
-    "poznamka": "Tvoříme pro vás poctivé jídlo, a to chce svůj čas u rozpálené pece. Hned jak srovnáme suroviny, nabídku sem doplníme."
+    "jidla": [
+      {
+        "nazev": "Polévka - čočková"
+      },
+      {
+        "nazev": "Tilapie na bílém víně a másle s tymiánem",
+        "popis": " vařené brambory",
+        "cena": 185
+      },
+      {
+        "nazev": "Španělský ptáček z vepřového masa",
+        "popis": " jasmínová rýže",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená vepřová játra",
+        "popis": " bramborový salát s majonézou",
+        "cena": 195
+      }
+    ]
   },
   "Patek": {
-    "jidla": [],
-    "poznamka": "Konec týdne si žádá něco speciálního, takže právě ladíme ty nejlepší kousky. Zastavte se za moment, páteční lístek se už chystá!"
+    "jidla": [
+      {
+        "nazev": "Polévka - cibulačka s opečeným chlebem"
+      },
+      {
+        "nazev": "Plněné taštičky povidlím",
+        "popis": " smažená strouhanka, máslo",
+        "cena": 185
+      },
+      {
+        "nazev": "Kuřecí roláda s nádivkou",
+        "popis": " bramborová kaše, okurek",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažená vepřová játra",
+        "popis": " bramborový salát s majonézou",
+        "cena": 195
+      }
+    ]
   }
 }
