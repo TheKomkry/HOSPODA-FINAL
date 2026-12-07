@@ -72,6 +72,11 @@
         "nazev": "Smažená vepřová játra",
         "popis": " bramborový salát s majonézou",
         "cena": 195
+      },
+      {
+        "nazev": "Pečené vepřové koleno",
+        "popis": " rozpečený chléb, jablka s křenem",
+        "cena": 239
       }
     ]
   },
@@ -94,6 +99,11 @@
         "nazev": "Smažená vepřová játra",
         "popis": " bramborový salát s majonézou",
         "cena": 195
+      },
+      {
+        "nazev": "Pečené vepřové koleno",
+        "popis": " rozpečený chléb, jablka s křenem",
+        "cena": 239
       }
     ]
   },
@@ -116,6 +126,11 @@
         "nazev": "Smažená vepřová játra",
         "popis": " bramborový salát s majonézou",
         "cena": 195
+      },
+      {
+        "nazev": "Pečené vepřové koleno",
+        "popis": " rozpečený chléb, jablka s křenem",
+        "cena": 239
       }
     ]
   }
