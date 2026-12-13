@@ -5,23 +5,133 @@
     "rok": 2026
   },
   "Pondeli": {
-    "jidla": [],
-    "poznamka": "Kovář právě rozdmýchává výheň a kuje plány na obědy. Dejte nám chviličku, než dnešní nabídku pořádně upečeme."
+    "jidla": [
+      {
+        "nazev": "Polévka - mrkvový krém se zázvorem"
+      },
+      {
+        "nazev": "Kuřecí rizoto po srbsku",
+        "popis": " strouhaná gouda, okurek",
+        "cena": 185
+      },
+      {
+        "nazev": "Masové koule",
+        "popis": " rajská omáčka, houskový knedlík",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažené sýrové duo",
+        "popis": " hranolky, domácí tatarka",
+        "cena": 195
+      }
+    ]
   },
   "Utery": {
-    "jidla": [],
-    "poznamka": "Nové recepty zrovna brousíme na kovadlině. Než začnou létat jiskry a menu bude hotové, můžete vybírat z našeho stálého lístku."
+    "jidla": [
+      {
+        "nazev": "Polévka - kmínová s vejcem"
+      },
+      {
+        "nazev": "Zadělávané fazolové lusky na smetaně",
+        "popis": " 2ks vejce, vařené brambory",
+        "cena": 185
+      },
+      {
+        "nazev": "Vykostěné kuřecí stehno na grilu",
+        "popis": " dionská omáčka, krokety",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažené sýrové duo",
+        "popis": " hranolky, domácí tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Anglický roastbeef",
+        "popis": " pečené grenaile, křenová majonéza",
+        "cena": 289
+      }
+    ]
   },
   "Streda": {
-    "jidla": [],
-    "poznamka": "V kuchyni to dnes duní, jak šéfkuchař vymýšlí ty nejlepší kombinace chutí. Polední menu už dostává jasné obrysy, brzy ho tu najdete!"
+    "jidla": [
+      {
+        "nazev": "Polévka - dršťková"
+      },
+      {
+        "nazev": "Uzená kladenská pečeně",
+        "popis": " čočka na kyselo, cibulka, okurek, chléb",
+        "cena": 185
+      },
+      {
+        "nazev": "Trhané vepřové maso BBQ",
+        "popis": " americké brambory, pikantní dip",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažené sýrové duo",
+        "popis": " hranolky, domácí tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Anglický roastbeef",
+        "popis": " pečené grenaile, křenová majonéza",
+        "cena": 289
+      }
+    ]
   },
   "Ctvrtek": {
-    "jidla": [],
-    "poznamka": "Tvoříme pro vás poctivé jídlo, a to chce svůj čas u rozpálené pece. Hned jak srovnáme suroviny, nabídku sem doplníme."
+    "jidla": [
+      {
+        "nazev": "Polévka - prdelačka"
+      },
+      {
+        "nazev": "Jitrnicový, jelitový prejt",
+        "popis": " vařené brambory",
+        "cena": 185
+      },
+      {
+        "nazev": "Bavorský karbanátek",
+        "popis": " bramborová kaše",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažené sýrové duo",
+        "popis": " hranolky, domácí tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Anglický roastbeef",
+        "popis": " pečené grenaile, křenová majonéza",
+        "cena": 289
+      }
+    ]
   },
   "Patek": {
-    "jidla": [],
-    "poznamka": "Konec týdne si žádá něco speciálního, takže právě ladíme ty nejlepší kousky. Zastavte se za moment, páteční lístek se už chystá!"
+    "jidla": [
+      {
+        "nazev": "Polévka - francouzská"
+      },
+      {
+        "nazev": "Tagliatelle s mákem, máslem a cukrem",
+        "popis": "",
+        "cena": 185
+      },
+      {
+        "nazev": "Kuřecí řízek v sýrovém těstíčku",
+        "popis": " šťouchané brambory, červená řepa",
+        "cena": 195
+      },
+      {
+        "nazev": "Smažené sýrové duo",
+        "popis": " hranolky, domácí tatarka",
+        "cena": 195
+      },
+      {
+        "nazev": "Anglický roastbeef",
+        "popis": " pečené grenaile, křenová majonéza",
+        "cena": 289
+      }
+    ]
   }
 }
