@@ -1,22 +1,27 @@
 {
-  "zacatekTydne": { "den": 21, "mesic": 12, "rok": 2026 },
+  "zacatekTydne": {
+    "den": 28,
+    "mesic": 12,
+    "rok": 2026
+  },
   "Pondeli": {
-    "jidla": [
-      { "nazev": "Polévka - květákový krém s římským kmínem" },
-      { "nazev": "Špagety po uhlířsku sypané parmezánem", "popis": "", "cena": 185 },
-      { "nazev": "Chalupářská masová směs", "popis": " jasmínová rýže", "cena": 195 },
-      { "nazev": "Smažený sýr gouda se šunkou", "popis": " hranolky, domácí tatarka", "cena": 195 }
-    ]
+    "jidla": [],
+    "poznamka": "Kovář právě rozdmýchává výheň a kuje plány na obědy. Dejte nám chviličku, než dnešní nabídku pořádně upečeme."
   },
   "Utery": {
-    "jidla": [
-      { "nazev": "Polévka - masový vývar po thajsku" },
-      { "nazev": "Kuřecí steak caprese", "popis": " mačkané brambory s cibulkou", "cena": 185 },
-      { "nazev": "Vepřové výpečky", "popis": " dušená kapusta se slaninou, bramborový knedlík", "cena": 195 },
-      { "nazev": "Smažený sýr gouda se šunkou", "popis": " hranolky, domácí tatarka", "cena": 235 }
-    ]
+    "jidla": [],
+    "poznamka": "Nové recepty zrovna brousíme na kovadlině. Než začnou létat jiskry a menu bude hotové, můžete vybírat z našeho stálého lístku."
   },
-  "Streda": { "jidla": [] },
-  "Ctvrtek": { "jidla": [] },
-  "Patek": { "jidla": [] }
+  "Streda": {
+    "jidla": [],
+    "poznamka": "V kuchyni to dnes duní, jak šéfkuchař vymýšlí ty nejlepší kombinace chutí. Polední menu už dostává jasné obrysy, brzy ho tu najdete!"
+  },
+  "Ctvrtek": {
+    "jidla": [],
+    "poznamka": "Tvoříme pro vás poctivé jídlo, a to chce svůj čas u rozpálené pece. Hned jak srovnáme suroviny, nabídku sem doplníme."
+  },
+  "Patek": {
+    "jidla": [],
+    "poznamka": "Konec týdne si žádá něco speciálního, takže právě ladíme ty nejlepší kousky. Zastavte se za moment, páteční lístek se už chystá!"
+  }
 }
